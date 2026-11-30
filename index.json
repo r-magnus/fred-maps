@@ -3791,8 +3791,8 @@
   }
  },
  "core": {
-  "bytes": 1454566135,
-  "builtAt": "2026-11-14T17:50:23.196Z",
+  "bytes": 1454558604,
+  "builtAt": "2026-11-30T21:24:36.044Z",
   "release": "core-2026-11",
   "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/core-2026-11/",
   "components": {
@@ -3809,7 +3809,7 @@
     {
      "path": "packs/core-fieldcards",
      "id": "core-fieldcards",
-     "version": "0.10.0"
+     "version": "0.11.1"
     },
     {
      "path": "packs/core-firstaid-army",
@@ -3976,38 +3976,38 @@
    },
    {
     "path": "licenses/NOTICE.txt",
-    "asset": "core--licenses__NOTICE.txt",
-    "bytes": 4380,
-    "sha256": "8b7de4455548963ebf76f440efe70d2795f741dc9b8d5ccc94f0838a2c956fd8",
-    "md5": "4d1f8ac98091f78937806deb56d75d9a"
+    "asset": "core-v0.11.1--licenses__NOTICE.txt",
+    "bytes": 4692,
+    "sha256": "75ec72b6ac23ffbf275a274ab856897b86ac9952469c02bc97d6d0be21dcb644",
+    "md5": "1a078e7bab8f7296ef1f8873f36b3771"
    },
    {
     "path": "packs/core-fieldcards/chunks.sqlite",
-    "asset": "core--packs__core-fieldcards__chunks.sqlite",
-    "bytes": 139264,
-    "sha256": "18bc878a7d6c9c3a449df5bd1a815ddc140860918fa0e5f789cd2ac5be7af589",
-    "md5": "6ec86179dc1f2843deeb1231a239bdb9"
+    "asset": "core-v0.11.1--packs__core-fieldcards__chunks.sqlite",
+    "bytes": 135168,
+    "sha256": "977786a29709fa5de99383ab3efa728f62cb04ce8ae76318059e067a05849ec2",
+    "md5": "cb1b4cfd7a7ae4a03036c0c1c2a76592"
    },
    {
     "path": "packs/core-fieldcards/manifest.json",
-    "asset": "core--packs__core-fieldcards__manifest.json",
-    "bytes": 471925,
-    "sha256": "9ac34fb89da2a6f27e0c5577030be5eb382077556b14d82387df548fed666290",
-    "md5": "be5cfdc031263af0b43bf79771e93702"
+    "asset": "core-v0.11.1--packs__core-fieldcards__manifest.json",
+    "bytes": 468178,
+    "sha256": "77a420cc947ac0340b19d37af0f0658dec91c8fce4da6fd5d16403a40fb4aabe",
+    "md5": "36877c76870a3a130b9fe02b28e0e0c3"
    },
    {
     "path": "packs/core-fieldcards/vectors.i8",
-    "asset": "core--packs__core-fieldcards__vectors.i8",
+    "asset": "core-v0.11.1--packs__core-fieldcards__vectors.i8",
     "bytes": 33792,
-    "sha256": "cdc93bc649b04e654a39e77ea9e76ea3def09ac7f700b905ca3e8874468b34ff",
-    "md5": "2296bcfccbb43dcb442f4ec135cdc83a"
+    "sha256": "112cec540d310be4abba14f40055bde7cfa1efdebd6ddade8f3c9d52cf220d35",
+    "md5": "ac6dec130e6ab2d0b92fb77f03eddf7f"
    },
    {
     "path": "packs/core-fieldcards/vectors.scale",
-    "asset": "core--packs__core-fieldcards__vectors.scale",
+    "asset": "core-v0.11.1--packs__core-fieldcards__vectors.scale",
     "bytes": 176,
-    "sha256": "720f510fb3168baa431ac33bad4785ab9fdb92029432a594edaa6ea34ac09bdb",
-    "md5": "f80a101c6bc0436fc7ad7b6c16f2e73d"
+    "sha256": "778a94e4a87737a5bdaafda27865164969a48c5354f3ce3d89cfdb26d8d6ec16",
+    "md5": "deb1363cd91be4c917fc02c78ab71961"
    },
    {
     "path": "packs/core-firstaid-army/chunks.sqlite",
