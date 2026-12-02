@@ -4,7 +4,7 @@
  "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/maps-2026-09/",
  "states": {
   "AK": {
-   "bytes": 1267054569,
+   "bytes": 1267045880,
    "builtAt": "2026-09-26T15:40:53.749Z",
    "components": {
     "basemap": {
@@ -35,10 +35,11 @@
     },
     {
      "path": "coverage-AK-voice.bin",
-     "asset": "AK--coverage-AK-voice.bin",
-     "bytes": 38127,
-     "sha256": "15934f3855680ca1a3b5c6457bfe85b4bf78af9b1d7c2b9d694c076336940a29",
-     "md5": "b70bedd9dcdb7457047831d3d7a6a5a1"
+     "asset": "coverage-AK-voice.bin",
+     "bytes": 29438,
+     "sha256": "8cedc56a339b55299dcd5fbd9ce288fb2a92ebbc86e341918533029074cd40c3",
+     "md5": "8a370d2d4931f626ed3d6375318eb48a",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-AK-z14.pmtiles",
@@ -78,7 +79,7 @@
    ]
   },
   "AL": {
-   "bytes": 292831036,
+   "bytes": 292833902,
    "builtAt": "2026-09-26T15:41:25.104Z",
    "components": {
     "basemap": {
@@ -109,10 +110,11 @@
     },
     {
      "path": "coverage-AL-voice.bin",
-     "asset": "AL--coverage-AL-voice.bin",
-     "bytes": 8388,
-     "sha256": "1ca6b7d477ec7a77d50bf2380f0ae68916cf5bb17bd8880c2db2bad7ffcb5b61",
-     "md5": "70ee270946cfd816ddac761e580a471b"
+     "asset": "coverage-AL-voice.bin",
+     "bytes": 11254,
+     "sha256": "7e3a257833ec55965ddaa783822ebbb9570b4c333152409b34a784e37226bc24",
+     "md5": "743e290d9fb8986a44cd50bcc05b7965",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-AL-z14.pmtiles",
@@ -152,7 +154,7 @@
    ]
   },
   "AR": {
-   "bytes": 146712949,
+   "bytes": 146714982,
    "builtAt": "2026-09-26T15:41:48.110Z",
    "components": {
     "basemap": {
@@ -183,10 +185,11 @@
     },
     {
      "path": "coverage-AR-voice.bin",
-     "asset": "AR--coverage-AR-voice.bin",
-     "bytes": 5983,
-     "sha256": "5a34c685699e371a6b97c6c276a35495469ad7bd72a3a84360e051fe14ec0bb5",
-     "md5": "36f16440f376b3d1752d5362d24f5c41"
+     "asset": "coverage-AR-voice.bin",
+     "bytes": 8016,
+     "sha256": "2829031e498dcc2bd43ec0e46770e32c623e27b37b184a2d6d7f4c9edb856b8a",
+     "md5": "e0851da68240daaa3dc39b0c74ecddd6",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-AR-z14.pmtiles",
@@ -226,7 +229,7 @@
    ]
   },
   "AZ": {
-   "bytes": 295735232,
+   "bytes": 295739694,
    "builtAt": "2026-09-26T15:42:14.581Z",
    "components": {
     "basemap": {
@@ -257,10 +260,11 @@
     },
     {
      "path": "coverage-AZ-voice.bin",
-     "asset": "AZ--coverage-AZ-voice.bin",
-     "bytes": 13332,
-     "sha256": "c4e5d84b00ff7810d5bef28c9f623dc8d95d19a679d130499f4e8fd2078cc2ed",
-     "md5": "d499193aadab06fad8b00046a418e056"
+     "asset": "coverage-AZ-voice.bin",
+     "bytes": 17794,
+     "sha256": "cd7df1bb447b743ddfda75da7fb81a8ecc9aeb1730afa8fe0598c4ef2fc3fb58",
+     "md5": "cbe84702b1a2eca9c5b7a791900a2e8f",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-AZ-z14.pmtiles",
@@ -300,7 +304,7 @@
    ]
   },
   "CA": {
-   "bytes": 791357248,
+   "bytes": 791362832,
    "builtAt": "2026-09-26T15:42:16.638Z",
    "components": {
     "basemap": {
@@ -331,10 +335,11 @@
     },
     {
      "path": "coverage-CA-voice.bin",
-     "asset": "CA--coverage-CA-voice.bin",
-     "bytes": 21765,
-     "sha256": "06dcc0804c3ad04487c550e686aef71db6f489f1172a6b4f4819e13a2d0450f4",
-     "md5": "c8b453036b559927c5bddbb3ae1b38b1"
+     "asset": "coverage-CA-voice.bin",
+     "bytes": 27349,
+     "sha256": "994f1d646c4baaccd7281f32481fd002d2f23da3fa11d5a46fc9fe74f53ccc34",
+     "md5": "e0fffdcdf615f1cc157354c8031d1a24",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-CA-z14.pmtiles",
@@ -374,7 +379,7 @@
    ]
   },
   "CO": {
-   "bytes": 315928275,
+   "bytes": 315932571,
    "builtAt": "2026-09-26T15:42:55.521Z",
    "components": {
     "basemap": {
@@ -405,10 +410,11 @@
     },
     {
      "path": "coverage-CO-voice.bin",
-     "asset": "CO--coverage-CO-voice.bin",
-     "bytes": 17131,
-     "sha256": "13a7df34ed8138c5e2041906989bd347add16d89a5c3a73d6346f221890b3ccb",
-     "md5": "62108e051b8a7329bc0ae8288351900a"
+     "asset": "coverage-CO-voice.bin",
+     "bytes": 21427,
+     "sha256": "4bcbb99bd9c470a2822fe43b6fc9d40b102f517a70a3f21b230cfed07bef3fd3",
+     "md5": "e1dc246a102a6eba913d6335e6e4c0da",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-CO-z14.pmtiles",
@@ -448,7 +454,7 @@
    ]
   },
   "CT": {
-   "bytes": 132807936,
+   "bytes": 132808004,
    "builtAt": "2026-09-26T15:43:00.495Z",
    "components": {
     "basemap": {
@@ -479,10 +485,11 @@
     },
     {
      "path": "coverage-CT-voice.bin",
-     "asset": "CT--coverage-CT-voice.bin",
-     "bytes": 883,
-     "sha256": "2db9da59dcb757f4bb52d490ea6eab11c5bb03876d73f3ca2ff63c917a3eddbd",
-     "md5": "1628e11317f909425ff52e03511328b3"
+     "asset": "coverage-CT-voice.bin",
+     "bytes": 951,
+     "sha256": "707213f6a9fb773b8b9ec7a749c270623473c0c733102846d5e94a709de31a7a",
+     "md5": "ac846c6e4bac99de7a9e721493049746",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-CT-z14.pmtiles",
@@ -522,7 +529,7 @@
    ]
   },
   "DC": {
-   "bytes": 29515485,
+   "bytes": 29515484,
    "builtAt": "2026-09-26T15:43:00.653Z",
    "components": {
     "basemap": {
@@ -550,10 +557,11 @@
     },
     {
      "path": "coverage-DC-voice.bin",
-     "asset": "DC--coverage-DC-voice.bin",
-     "bytes": 206,
-     "sha256": "f722ba0ba5670ef6fac455bab80f6787e2ee02eacbd2f99502f4acdc711bfce3",
-     "md5": "3298f477f26fba9ecfcc054efd588d11"
+     "asset": "coverage-DC-voice.bin",
+     "bytes": 205,
+     "sha256": "3d22dcad26fee0a2bb06ddd884a465bf61c24277bb0b969eba2f94f8c32b42da",
+     "md5": "2edd38101b5331fbfb4fad374c9f4675",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-DC-z14.pmtiles",
@@ -565,7 +573,7 @@
    ]
   },
   "DE": {
-   "bytes": 56376460,
+   "bytes": 56376484,
    "builtAt": "2026-09-26T15:43:04.405Z",
    "components": {
     "basemap": {
@@ -596,10 +604,11 @@
     },
     {
      "path": "coverage-DE-voice.bin",
-     "asset": "DE--coverage-DE-voice.bin",
-     "bytes": 674,
-     "sha256": "d38e7f625a962f2de041487f0df20ef3ebd1bd0f0f864ddf98699a3418250ef1",
-     "md5": "f4bece99f61346b24d3568424ed71677"
+     "asset": "coverage-DE-voice.bin",
+     "bytes": 698,
+     "sha256": "452102797f99181516dc61f35265e10e10df78c89dec3fa35ab3bb110ed8bc47",
+     "md5": "84f3094717fdd7939ea1067684e527a9",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-DE-z14.pmtiles",
@@ -639,7 +648,7 @@
    ]
   },
   "FL": {
-   "bytes": 622791829,
+   "bytes": 622792379,
    "builtAt": "2026-09-26T15:43:33.577Z",
    "components": {
     "basemap": {
@@ -670,10 +679,11 @@
     },
     {
      "path": "coverage-FL-voice.bin",
-     "asset": "FL--coverage-FL-voice.bin",
-     "bytes": 9523,
-     "sha256": "076f54befc2c6eee5d1b99aa91909fdfac1b1e1523e84c7c79b2d0c172baca7b",
-     "md5": "31d526379356ae02b7599f0997a2f565"
+     "asset": "coverage-FL-voice.bin",
+     "bytes": 10073,
+     "sha256": "34e525e33acb0425bd90f74840eb63cb7c18120a5e6179349c35b793333da245",
+     "md5": "35cd9fc52a322c7fa8bc624bd5ef6b57",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-FL-z14.pmtiles",
@@ -713,7 +723,7 @@
    ]
   },
   "GA": {
-   "bytes": 415193758,
+   "bytes": 415196904,
    "builtAt": "2026-09-26T15:44:06.462Z",
    "components": {
     "basemap": {
@@ -744,10 +754,11 @@
     },
     {
      "path": "coverage-GA-voice.bin",
-     "asset": "GA--coverage-GA-voice.bin",
-     "bytes": 7985,
-     "sha256": "2facb46445c19d4e9ad41f3e0c412a05654054e9a0d7db74d12bfe9200467951",
-     "md5": "1b99bd63664983abaf8a2e85c81ede88"
+     "asset": "coverage-GA-voice.bin",
+     "bytes": 11131,
+     "sha256": "4542ee0d3eac35972b7436c6e68248b81d4b9c5501875ea9f1093909661d3196",
+     "md5": "19ce0e17a67c228abc43de26180b43ef",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-GA-z14.pmtiles",
@@ -787,7 +798,7 @@
    ]
   },
   "HI": {
-   "bytes": 21293793,
+   "bytes": 21294036,
    "builtAt": "2026-09-26T15:44:11.512Z",
    "components": {
     "basemap": {
@@ -818,10 +829,11 @@
     },
     {
      "path": "coverage-HI-voice.bin",
-     "asset": "HI--coverage-HI-voice.bin",
-     "bytes": 2350,
-     "sha256": "8ea174c87c7658a3796107e0ffd55292f09e74f9f06c873665fad0b8bc4f4be4",
-     "md5": "c45cef68b25efa4bb622e700f7a9a535"
+     "asset": "coverage-HI-voice.bin",
+     "bytes": 2593,
+     "sha256": "69c96db514c97528ae71b73104f4da5b0375b1f7255e88aca74f055683096c0c",
+     "md5": "24245e6c5db33a7cd1908b1bcb449975",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-HI-z14.pmtiles",
@@ -861,7 +873,7 @@
    ]
   },
   "IA": {
-   "bytes": 206432158,
+   "bytes": 206432949,
    "builtAt": "2026-09-26T15:44:34.951Z",
    "components": {
     "basemap": {
@@ -892,10 +904,11 @@
     },
     {
      "path": "coverage-IA-voice.bin",
-     "asset": "IA--coverage-IA-voice.bin",
-     "bytes": 5171,
-     "sha256": "62b3685ca61f09eb19329bec3b91cf979040cff114f61e6b6bc406baa3797887",
-     "md5": "bb9c3ee3a40267668db9de5f524c3190"
+     "asset": "coverage-IA-voice.bin",
+     "bytes": 5962,
+     "sha256": "aeb9bf1cf084a4b5a7404962665c408f0a5a7f02810db6d76af3082c5cc40bdc",
+     "md5": "dfe5b6c9abad32a36c9c3708324da2f9",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-IA-z14.pmtiles",
@@ -935,7 +948,7 @@
    ]
   },
   "ID": {
-   "bytes": 338141222,
+   "bytes": 338140109,
    "builtAt": "2026-09-26T15:44:59.666Z",
    "components": {
     "basemap": {
@@ -966,10 +979,11 @@
     },
     {
      "path": "coverage-ID-voice.bin",
-     "asset": "ID--coverage-ID-voice.bin",
-     "bytes": 15303,
-     "sha256": "22942dea26e75723957dd1b3043305c23e561e53220e0ea6eae1feb09334b812",
-     "md5": "a6e6700b3f7e85b4548b32ab56a4989c"
+     "asset": "coverage-ID-voice.bin",
+     "bytes": 14190,
+     "sha256": "63fc6874a44289c9987a190d924b52dd0e79715df99b206ee0e18890c3215dc8",
+     "md5": "6923738bc8a21a8c2f2388114d5f51d5",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-ID-z14.pmtiles",
@@ -1009,7 +1023,7 @@
    ]
   },
   "IL": {
-   "bytes": 339974373,
+   "bytes": 339975096,
    "builtAt": "2026-09-26T15:45:26.035Z",
    "components": {
     "basemap": {
@@ -1040,10 +1054,11 @@
     },
     {
      "path": "coverage-IL-voice.bin",
-     "asset": "IL--coverage-IL-voice.bin",
-     "bytes": 5439,
-     "sha256": "2058c4db57a23b639d41f44859e01ff64c882340dc6c7f69eaab69f38fec1d1a",
-     "md5": "376d9eb4e6f622e0eaa652815ea3b27e"
+     "asset": "coverage-IL-voice.bin",
+     "bytes": 6162,
+     "sha256": "13544d9905b292b55207d090165674bbb4f3a12ed5f5bd213dbd1918c4ef118d",
+     "md5": "b3d89303d8fa933b9169cada4106ea2f",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-IL-z14.pmtiles",
@@ -1083,7 +1098,7 @@
    ]
   },
   "IN": {
-   "bytes": 242561254,
+   "bytes": 242561772,
    "builtAt": "2026-09-26T15:45:42.380Z",
    "components": {
     "basemap": {
@@ -1114,10 +1129,11 @@
     },
     {
      "path": "coverage-IN-voice.bin",
-     "asset": "IN--coverage-IN-voice.bin",
-     "bytes": 4055,
-     "sha256": "0d8a86e4592f51cd64f2aeb0424fd17c8045f5c64749b9f88ceb711df74b0ba0",
-     "md5": "71708b8158a760fdbde6a6e72dc37b81"
+     "asset": "coverage-IN-voice.bin",
+     "bytes": 4573,
+     "sha256": "b64996a0a4004c9a49cd5c66b5367b95cafc65797c5b66332b7138cba59b1f7c",
+     "md5": "4180a1ebb50ccbf4c18e73323201ec60",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-IN-z14.pmtiles",
@@ -1157,7 +1173,7 @@
    ]
   },
   "KS": {
-   "bytes": 160139318,
+   "bytes": 160140373,
    "builtAt": "2026-09-26T15:46:21.699Z",
    "components": {
     "basemap": {
@@ -1188,10 +1204,11 @@
     },
     {
      "path": "coverage-KS-voice.bin",
-     "asset": "KS--coverage-KS-voice.bin",
-     "bytes": 9314,
-     "sha256": "db27c85593e55dc49b3defaa1b4740debfa1b52fcb9a9db2acae59accedf1702",
-     "md5": "ad0959b9cb5409b95d22d0f305918b35"
+     "asset": "coverage-KS-voice.bin",
+     "bytes": 10369,
+     "sha256": "a79799660ed2841f5cbeadb6bc90a00c8adc9a279cf7703d074ed1b88b6533aa",
+     "md5": "320b10954d33726110c5e715b37082db",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-KS-z14.pmtiles",
@@ -1231,7 +1248,7 @@
    ]
   },
   "KY": {
-   "bytes": 279193349,
+   "bytes": 279195420,
    "builtAt": "2026-09-26T15:46:39.839Z",
    "components": {
     "basemap": {
@@ -1262,10 +1279,11 @@
     },
     {
      "path": "coverage-KY-voice.bin",
-     "asset": "KY--coverage-KY-voice.bin",
-     "bytes": 6318,
-     "sha256": "0326d2ed3838c3e4d5fc30faf9ef94639c4616e69c145f372c7f7b532e9c3e38",
-     "md5": "57dfa3cdcefb02d4c95f2f56edfac942"
+     "asset": "coverage-KY-voice.bin",
+     "bytes": 8389,
+     "sha256": "a3c30268db9ae511546c39bc7233ed5b0d6fe06261e75f1e1b8efe7b97b0a820",
+     "md5": "e5b814ae5363c6cd735878f547951638",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-KY-z14.pmtiles",
@@ -1305,7 +1323,7 @@
    ]
   },
   "LA": {
-   "bytes": 163012186,
+   "bytes": 163013127,
    "builtAt": "2026-09-26T15:47:01.099Z",
    "components": {
     "basemap": {
@@ -1336,10 +1354,11 @@
     },
     {
      "path": "coverage-LA-voice.bin",
-     "asset": "LA--coverage-LA-voice.bin",
-     "bytes": 7008,
-     "sha256": "171fb8cf4f4db9ecd5f8818ffd40b370a99d808f4c82afdfa4346ca2a3241b9c",
-     "md5": "aa81196f3eca0d30ecada1a86a8033b4"
+     "asset": "coverage-LA-voice.bin",
+     "bytes": 7949,
+     "sha256": "2295280e8290ac485f56e54fe65be7a4346118f5554b5034b643456097b56fd7",
+     "md5": "40988ba9676d639b5e5cb86f421c0a5f",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-LA-z14.pmtiles",
@@ -1379,7 +1398,7 @@
    ]
   },
   "MA": {
-   "bytes": 230396223,
+   "bytes": 230396342,
    "builtAt": "2026-09-26T15:47:07.009Z",
    "components": {
     "basemap": {
@@ -1410,10 +1429,11 @@
     },
     {
      "path": "coverage-MA-voice.bin",
-     "asset": "MA--coverage-MA-voice.bin",
-     "bytes": 1890,
-     "sha256": "4245c7aeb28ba8fdd6a24a1029a77f122635c03bd74c2d104528fc00f4ee2275",
-     "md5": "e487ab8952cba31fba57a75d5ba39077"
+     "asset": "coverage-MA-voice.bin",
+     "bytes": 2009,
+     "sha256": "b8273d64b49240223b389a82f4b7fe4be5d6f969b85add75d19dac61c0471a04",
+     "md5": "ae59c6078ac5941482519f65411976dc",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MA-z14.pmtiles",
@@ -1453,7 +1473,7 @@
    ]
   },
   "MD": {
-   "bytes": 256306539,
+   "bytes": 256306819,
    "builtAt": "2026-09-26T15:47:12.526Z",
    "components": {
     "basemap": {
@@ -1484,10 +1504,11 @@
     },
     {
      "path": "coverage-MD-voice.bin",
-     "asset": "MD--coverage-MD-voice.bin",
-     "bytes": 2042,
-     "sha256": "c64eaa5842d9ec1f79ef3f0fd29139c1c1c3339857487a95f864656abd26ccd2",
-     "md5": "2c2294439b16a65ebd4108008face779"
+     "asset": "coverage-MD-voice.bin",
+     "bytes": 2322,
+     "sha256": "31e46df05d560388b5cd34b63e2ddbbc768858fa1b188be49330443f005720b0",
+     "md5": "4853fa0daaf8564037bdb1d62b0c6c06",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MD-z14.pmtiles",
@@ -1527,7 +1548,7 @@
    ]
   },
   "ME": {
-   "bytes": 173061861,
+   "bytes": 173062480,
    "builtAt": "2026-09-26T15:47:22.973Z",
    "components": {
     "basemap": {
@@ -1558,10 +1579,11 @@
     },
     {
      "path": "coverage-ME-voice.bin",
-     "asset": "ME--coverage-ME-voice.bin",
-     "bytes": 5529,
-     "sha256": "92be74dff46238870862d44318eee90005c3517edf4e267d8e6d723013881bf8",
-     "md5": "2f4c32ad9fdf4b91d1e9ce3bc7f11d47"
+     "asset": "coverage-ME-voice.bin",
+     "bytes": 6148,
+     "sha256": "a886568aaef0b377c2d1820c8479635df78392e9906a7acc1806151f83c1103c",
+     "md5": "10f9320a17b94bbd72b133c45a0c292b",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-ME-z14.pmtiles",
@@ -1601,7 +1623,7 @@
    ]
   },
   "MI": {
-   "bytes": 598175253,
+   "bytes": 598176855,
    "builtAt": "2026-09-26T15:47:51.495Z",
    "components": {
     "basemap": {
@@ -1632,10 +1654,11 @@
     },
     {
      "path": "coverage-MI-voice.bin",
-     "asset": "MI--coverage-MI-voice.bin",
-     "bytes": 9573,
-     "sha256": "f19e9321612961dcd0f6bf1e69748a5430d99bfc02f355653412f87c9183f562",
-     "md5": "5ec3de1daa8f86fd5106c48182c8b8db"
+     "asset": "coverage-MI-voice.bin",
+     "bytes": 11175,
+     "sha256": "2efbd2d499432c084383eef3f7726669dc818077bc5113c721e1a8d5270a95db",
+     "md5": "72063fa07bd7a46446cafae760fc39a3",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MI-z14.pmtiles",
@@ -1675,7 +1698,7 @@
    ]
   },
   "MN": {
-   "bytes": 434128701,
+   "bytes": 434129784,
    "builtAt": "2026-09-26T15:48:25.554Z",
    "components": {
     "basemap": {
@@ -1706,10 +1729,11 @@
     },
     {
      "path": "coverage-MN-voice.bin",
-     "asset": "MN--coverage-MN-voice.bin",
-     "bytes": 7878,
-     "sha256": "92f690fe660fa761ac5fe4ee258310655fea1fad77c339a3bce0789cc7b7ad1b",
-     "md5": "b7848bbead55f4cbdb85bbd0d9ea9326"
+     "asset": "coverage-MN-voice.bin",
+     "bytes": 8961,
+     "sha256": "56a098bfc08ba044ac12db0ae7564a0a6fbfffb8c1624e45f5a1ed1b6f09fc3c",
+     "md5": "04641afcf1807273002319d96a8ce5c6",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MN-z14.pmtiles",
@@ -1749,7 +1773,7 @@
    ]
   },
   "MO": {
-   "bytes": 327268397,
+   "bytes": 327270731,
    "builtAt": "2026-09-26T15:48:54.852Z",
    "components": {
     "basemap": {
@@ -1780,10 +1804,11 @@
     },
     {
      "path": "coverage-MO-voice.bin",
-     "asset": "MO--coverage-MO-voice.bin",
-     "bytes": 6377,
-     "sha256": "05f979d1b15bc4788645980520d09f5824539b9c82b339ceef4774faecf7b99d",
-     "md5": "a3095041c6526574ea63996ffe09f2d7"
+     "asset": "coverage-MO-voice.bin",
+     "bytes": 8711,
+     "sha256": "0564d4b097a5f0ef2e2226985cef24dcf56972f090f298c877dd0dee60715db5",
+     "md5": "deffbfbf2be909bff8d578ca78652ef6",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MO-z14.pmtiles",
@@ -1823,7 +1848,7 @@
    ]
   },
   "MS": {
-   "bytes": 143628708,
+   "bytes": 143629885,
    "builtAt": "2026-09-26T15:49:22.959Z",
    "components": {
     "basemap": {
@@ -1854,10 +1879,11 @@
     },
     {
      "path": "coverage-MS-voice.bin",
-     "asset": "MS--coverage-MS-voice.bin",
-     "bytes": 8098,
-     "sha256": "015c779573c5b6b77d566ca045791aaf08f608fbd758228b202cc437c0b2dbb2",
-     "md5": "645ffe90112b56c5aa08f87fcd9412d2"
+     "asset": "coverage-MS-voice.bin",
+     "bytes": 9275,
+     "sha256": "d85ab0407f75050c40fb2092fe1fb4f590ed73de942f09a6eaa405a3ba929560",
+     "md5": "7fc1f694282833aef5683925960ce26b",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MS-z14.pmtiles",
@@ -1897,7 +1923,7 @@
    ]
   },
   "MT": {
-   "bytes": 316877268,
+   "bytes": 316881906,
    "builtAt": "2026-09-26T15:50:11.099Z",
    "components": {
     "basemap": {
@@ -1928,10 +1954,11 @@
     },
     {
      "path": "coverage-MT-voice.bin",
-     "asset": "MT--coverage-MT-voice.bin",
-     "bytes": 23976,
-     "sha256": "fc5cbebf2d451158d296c2670cc7ddad81f96daaf08b097f481dbf2f7474f9f0",
-     "md5": "dacd80233f3cd74b653c6617f2d73b62"
+     "asset": "coverage-MT-voice.bin",
+     "bytes": 28614,
+     "sha256": "8ad11815b89a124659276faccdd2f3b885e34f7efbdb3bc7e0c8dc45db384d82",
+     "md5": "fc94859f610623383132f7a4a7061f53",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-MT-z14.pmtiles",
@@ -1971,7 +1998,7 @@
    ]
   },
   "NC": {
-   "bytes": 454351072,
+   "bytes": 454352633,
    "builtAt": "2026-09-26T15:50:39.226Z",
    "components": {
     "basemap": {
@@ -2002,10 +2029,11 @@
     },
     {
      "path": "coverage-NC-voice.bin",
-     "asset": "NC--coverage-NC-voice.bin",
-     "bytes": 7257,
-     "sha256": "168f3e9e64f18882bb8df8ce6f17f92a9dd0e6b59d57f88501351f5c63b33f2f",
-     "md5": "d3da64fefbf0a0cda3ae8203e8290019"
+     "asset": "coverage-NC-voice.bin",
+     "bytes": 8818,
+     "sha256": "212990d61676ee36e8df4678d3afeae8a975fd193cc5d89805aa908f277bea8d",
+     "md5": "2d7d6fc086d90e5fed43849c94145da1",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NC-z14.pmtiles",
@@ -2045,7 +2073,7 @@
    ]
   },
   "ND": {
-   "bytes": 131709136,
+   "bytes": 131709959,
    "builtAt": "2026-09-26T15:51:09.463Z",
    "components": {
     "basemap": {
@@ -2076,10 +2104,11 @@
     },
     {
      "path": "coverage-ND-voice.bin",
-     "asset": "ND--coverage-ND-voice.bin",
-     "bytes": 5890,
-     "sha256": "cf4bb66b14aaa308dfd4ce5190805ed98eeef379963e614c5419cef6045b0840",
-     "md5": "efdfe700220ffec573f29b3b8bcdaa7c"
+     "asset": "coverage-ND-voice.bin",
+     "bytes": 6713,
+     "sha256": "804a7a0b3fe8c0ef27ede621fa7171fe86c140cb2e96c8adaf1a8c11aee6ce80",
+     "md5": "117d370696742aa42c30171415b4ce83",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-ND-z14.pmtiles",
@@ -2119,7 +2148,7 @@
    ]
   },
   "NE": {
-   "bytes": 156427381,
+   "bytes": 156431171,
    "builtAt": "2026-09-26T15:51:45.360Z",
    "components": {
     "basemap": {
@@ -2150,10 +2179,11 @@
     },
     {
      "path": "coverage-NE-voice.bin",
-     "asset": "NE--coverage-NE-voice.bin",
-     "bytes": 10971,
-     "sha256": "8b4cac12b84a42413046d12e736c99dd26d4cc1b02e69de814d6a37d593e0f6d",
-     "md5": "b07d2517f9d35b0bdf8a9a0dd5136c12"
+     "asset": "coverage-NE-voice.bin",
+     "bytes": 14761,
+     "sha256": "3342a109579fbca61c2066219363bb72d0f020395e33999b6f1643316da9e1a1",
+     "md5": "f0933f97c6405dc21de295e0d7c72062",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NE-z14.pmtiles",
@@ -2193,7 +2223,7 @@
    ]
   },
   "NH": {
-   "bytes": 132371686,
+   "bytes": 132372007,
    "builtAt": "2026-09-26T15:51:50.663Z",
    "components": {
     "basemap": {
@@ -2224,10 +2254,11 @@
     },
     {
      "path": "coverage-NH-voice.bin",
-     "asset": "NH--coverage-NH-voice.bin",
-     "bytes": 1691,
-     "sha256": "672736e51931d92ec09564d7afbe7b5f1c7624e0adba71ff3437a6ba6de3d861",
-     "md5": "bde8d63babc1a5aa003338cb82eed089"
+     "asset": "coverage-NH-voice.bin",
+     "bytes": 2012,
+     "sha256": "e32aca669bf34d320748d38aff5b95a04f6c353df68b0fc3e85828b216a90f8e",
+     "md5": "0e79da6a0b6ac42c33609eba3e4b8aaf",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NH-z14.pmtiles",
@@ -2267,7 +2298,7 @@
    ]
   },
   "NJ": {
-   "bytes": 192577509,
+   "bytes": 192577651,
    "builtAt": "2026-09-26T15:51:57.083Z",
    "components": {
     "basemap": {
@@ -2298,10 +2329,11 @@
     },
     {
      "path": "coverage-NJ-voice.bin",
-     "asset": "NJ--coverage-NJ-voice.bin",
-     "bytes": 1475,
-     "sha256": "a87c1bc930a0a87f6be879d6b581a03e8cb744fcda97b6f08fb8151c33e94866",
-     "md5": "e03bde4d3f227c5a5da3a57227b2a9d2"
+     "asset": "coverage-NJ-voice.bin",
+     "bytes": 1617,
+     "sha256": "2b9fff1159324a9b0a0667058bfdff860e8f77d3fbd50b49d0615e0180c9f8f9",
+     "md5": "d4aea9596cad558c2c006440f6ab8fa0",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NJ-z14.pmtiles",
@@ -2341,7 +2373,7 @@
    ]
   },
   "NM": {
-   "bytes": 191771395,
+   "bytes": 191775232,
    "builtAt": "2026-09-26T15:52:36.179Z",
    "components": {
     "basemap": {
@@ -2372,10 +2404,11 @@
     },
     {
      "path": "coverage-NM-voice.bin",
-     "asset": "NM--coverage-NM-voice.bin",
-     "bytes": 12924,
-     "sha256": "d249cfe68892b793a21a9a7319bfcec25ccf117fd110a9d9df4f089b34f7faf1",
-     "md5": "4418c0aa5d1b911c4a0364d5ba75999d"
+     "asset": "coverage-NM-voice.bin",
+     "bytes": 16761,
+     "sha256": "c96364fabbd358036da9041d555fc4dd7f28f982c900e00000932c1f586720e7",
+     "md5": "dc706473b2913d4699d3bf60e86085b2",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NM-z14.pmtiles",
@@ -2415,7 +2448,7 @@
    ]
   },
   "NV": {
-   "bytes": 288321299,
+   "bytes": 288323632,
    "builtAt": "2026-09-26T15:53:04.038Z",
    "components": {
     "basemap": {
@@ -2446,10 +2479,11 @@
     },
     {
      "path": "coverage-NV-voice.bin",
-     "asset": "NV--coverage-NV-voice.bin",
-     "bytes": 18115,
-     "sha256": "a8a00c08db00ea9a7288eca584c25ea9f6785884730fa1672547e5ec8d76888f",
-     "md5": "851d661b1cbec88e851ccc2da3dd53d0"
+     "asset": "coverage-NV-voice.bin",
+     "bytes": 20448,
+     "sha256": "de16bab020abf3111570b810a600391d7102337c869571e9f58256dd31b74831",
+     "md5": "5f40aa74a21487e5856f140fefcf7d34",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NV-z14.pmtiles",
@@ -2489,7 +2523,7 @@
    ]
   },
   "NY": {
-   "bytes": 688506675,
+   "bytes": 688508314,
    "builtAt": "2026-09-26T15:53:20.309Z",
    "components": {
     "basemap": {
@@ -2520,10 +2554,11 @@
     },
     {
      "path": "coverage-NY-voice.bin",
-     "asset": "NY--coverage-NY-voice.bin",
-     "bytes": 6917,
-     "sha256": "7ffe8cb0a068f3a231f53cb74667116965f8102c29feea0e7aef349f97b5adee",
-     "md5": "ad7925e47fe68f6b912665ce4a8c1aae"
+     "asset": "coverage-NY-voice.bin",
+     "bytes": 8556,
+     "sha256": "38b20e3e189bce70bd009d946d5b0cb3207041c2940365c2bb83aaa9168625b9",
+     "md5": "1edd9b53f7ef69a6bb6b57fccab000ef",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-NY-z14.pmtiles",
@@ -2563,7 +2598,7 @@
    ]
   },
   "OH": {
-   "bytes": 347489163,
+   "bytes": 347489871,
    "builtAt": "2026-09-26T15:53:36.015Z",
    "components": {
     "basemap": {
@@ -2594,10 +2629,11 @@
     },
     {
      "path": "coverage-OH-voice.bin",
-     "asset": "OH--coverage-OH-voice.bin",
-     "bytes": 4397,
-     "sha256": "4a0e06b122adce979f2f7e09cd0e68fe4cb3dd48a4fc6c7eaf47f48fe80a9adf",
-     "md5": "230d0067088e02f91f1eb2ca1a64b4fa"
+     "asset": "coverage-OH-voice.bin",
+     "bytes": 5105,
+     "sha256": "822dbe3bafd15f78bf1602384dc77bdf3aeba5c2147f6768532cce5e6efe9a87",
+     "md5": "cd1676ec73596af56598a1ef3a417ada",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-OH-z14.pmtiles",
@@ -2637,7 +2673,7 @@
    ]
   },
   "OK": {
-   "bytes": 187701295,
+   "bytes": 187702277,
    "builtAt": "2026-09-26T15:54:06.528Z",
    "components": {
     "basemap": {
@@ -2668,10 +2704,11 @@
     },
     {
      "path": "coverage-OK-voice.bin",
-     "asset": "OK--coverage-OK-voice.bin",
-     "bytes": 8610,
-     "sha256": "c664a1fe13c10fd28c1dd650e22970f1909ab7caef0142c843d1d0f8b446aa3f",
-     "md5": "3d0e46061cb52d775f770431fcd0bb19"
+     "asset": "coverage-OK-voice.bin",
+     "bytes": 9592,
+     "sha256": "be1d60d4cc0816ada3e952ccced26fb68b6b50e7eca429253bb4d2b0eed88101",
+     "md5": "4bfc0fbc83700cd6647a1b5ce0e9630e",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-OK-z14.pmtiles",
@@ -2711,7 +2748,7 @@
    ]
   },
   "OR": {
-   "bytes": 322561427,
+   "bytes": 322565512,
    "builtAt": "2026-09-26T15:54:38.891Z",
    "components": {
     "basemap": {
@@ -2742,10 +2779,11 @@
     },
     {
      "path": "coverage-OR-voice.bin",
-     "asset": "OR--coverage-OR-voice.bin",
-     "bytes": 15226,
-     "sha256": "ebeae2bf1557ca6672f503a360609f80401362271ab55a348b8bcc4fd15d289e",
-     "md5": "dac31499fb7e657aa8faaec0ac81e4b6"
+     "asset": "coverage-OR-voice.bin",
+     "bytes": 19311,
+     "sha256": "adbfe24e113c17820b8dc8b42db13f973f9b934fb7bd241c43f4cfcf2ea9adbc",
+     "md5": "4126701e9c724fea35faf34b8b893b56",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-OR-z14.pmtiles",
@@ -2785,7 +2823,7 @@
    ]
   },
   "PA": {
-   "bytes": 348979231,
+   "bytes": 348981186,
    "builtAt": "2026-09-26T15:54:53.432Z",
    "components": {
     "basemap": {
@@ -2816,10 +2854,11 @@
     },
     {
      "path": "coverage-PA-voice.bin",
-     "asset": "PA--coverage-PA-voice.bin",
-     "bytes": 4797,
-     "sha256": "6f5b0b5b09ddc2396effd2939f90a93d447225f3df88dbf25360c13a42124580",
-     "md5": "acb4faaa6dc664f6a9534f870aa8f8f0"
+     "asset": "coverage-PA-voice.bin",
+     "bytes": 6752,
+     "sha256": "1bea5b8f96c1673f1d4314cae0e41ac928923b02acb223996d8d1a432bc06102",
+     "md5": "80c7a423d02d80735cbd42e9657e0391",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-PA-z14.pmtiles",
@@ -2859,7 +2898,7 @@
    ]
   },
   "PR": {
-   "bytes": 26801348,
+   "bytes": 26801678,
    "builtAt": "2026-09-26T15:54:57.391Z",
    "components": {
     "basemap": {
@@ -2887,10 +2926,11 @@
     },
     {
      "path": "coverage-PR-voice.bin",
-     "asset": "PR--coverage-PR-voice.bin",
-     "bytes": 1063,
-     "sha256": "f088b7a887ac0725c39e12e20dcd53e318f1da1f6a476bb7aa3f701913ec37ac",
-     "md5": "2f901f746cbc804af4505ba7146b5ed2"
+     "asset": "coverage-PR-voice.bin",
+     "bytes": 1393,
+     "sha256": "0eb836546e73ba74381d54a337663759ccfda267f5ebaf5bd86282c98873de32",
+     "md5": "22b3a036c71e2904e8168284ba4de479",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-PR-z14.pmtiles",
@@ -2902,7 +2942,7 @@
    ]
   },
   "RI": {
-   "bytes": 63960839,
+   "bytes": 63960872,
    "builtAt": "2026-09-26T15:55:00.509Z",
    "components": {
     "basemap": {
@@ -2933,10 +2973,11 @@
     },
     {
      "path": "coverage-RI-voice.bin",
-     "asset": "RI--coverage-RI-voice.bin",
-     "bytes": 581,
-     "sha256": "60b0966da7fc91b6d2e6ed75688bc987aa97a1c55a1376473194300b10940d48",
-     "md5": "0218b62081ff371bb4d279df8d239396"
+     "asset": "coverage-RI-voice.bin",
+     "bytes": 614,
+     "sha256": "3e06326d38f8400560f5477bc8a88fea345ac13d769f54d129bb172ed2fd29f8",
+     "md5": "1f696a9a82fe51f8510694db16d606b7",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-RI-z14.pmtiles",
@@ -2976,7 +3017,7 @@
    ]
   },
   "SC": {
-   "bytes": 223717249,
+   "bytes": 223717586,
    "builtAt": "2026-09-26T15:55:18.613Z",
    "components": {
     "basemap": {
@@ -3007,10 +3048,11 @@
     },
     {
      "path": "coverage-SC-voice.bin",
-     "asset": "SC--coverage-SC-voice.bin",
-     "bytes": 4750,
-     "sha256": "82d1747a851da4169ed3ee58f1f550fbef35570d96e6b90d41ac533ca0276205",
-     "md5": "dc923376bcaf7c491d3a48c7dc4a1159"
+     "asset": "coverage-SC-voice.bin",
+     "bytes": 5087,
+     "sha256": "9b310101754789e523865c66e2a2a2d4b924856419bfb4e6e36b74ddeabcce53",
+     "md5": "4719ecb08c4ddd6a509e1c18fd8c2920",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-SC-z14.pmtiles",
@@ -3050,7 +3092,7 @@
    ]
   },
   "SD": {
-   "bytes": 119744692,
+   "bytes": 119746308,
    "builtAt": "2026-09-26T15:55:52.528Z",
    "components": {
     "basemap": {
@@ -3081,10 +3123,11 @@
     },
     {
      "path": "coverage-SD-voice.bin",
-     "asset": "SD--coverage-SD-voice.bin",
-     "bytes": 7995,
-     "sha256": "a35eb895e0fc8b3740edcfa53d026efdadfc04c4de58777a37cbdd14544626aa",
-     "md5": "47ae39c0d9859097c757db6c434f1fd8"
+     "asset": "coverage-SD-voice.bin",
+     "bytes": 9611,
+     "sha256": "67c9168b0c60817ca276d634fdb78b11eb7ef38c77e8998920c5c662c4d7fa26",
+     "md5": "ef5ca2509c62408c6cdc3a733e9a6a23",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-SD-z14.pmtiles",
@@ -3124,7 +3167,7 @@
    ]
   },
   "TN": {
-   "bytes": 251535391,
+   "bytes": 251536588,
    "builtAt": "2026-09-26T15:56:13.989Z",
    "components": {
     "basemap": {
@@ -3155,10 +3198,11 @@
     },
     {
      "path": "coverage-TN-voice.bin",
-     "asset": "TN--coverage-TN-voice.bin",
-     "bytes": 6270,
-     "sha256": "cb88ff54d64bafdfd09fbe31050c65e09d5b21a0f4d22e916d9e96a5eca14008",
-     "md5": "29ed6c6a1b87d61842f20827ee52c871"
+     "asset": "coverage-TN-voice.bin",
+     "bytes": 7467,
+     "sha256": "66dc60609f8b5f4255d8cd85548a8f04e1b6e629399b3e337e341303f0298086",
+     "md5": "1ed6a0ea5e6ae52e23a68c0066adcf1b",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-TN-z14.pmtiles",
@@ -3198,7 +3242,7 @@
    ]
   },
   "TX": {
-   "bytes": 781831686,
+   "bytes": 781836199,
    "builtAt": "2026-09-26T15:57:44.366Z",
    "components": {
     "basemap": {
@@ -3229,10 +3273,11 @@
     },
     {
      "path": "coverage-TX-voice.bin",
-     "asset": "TX--coverage-TX-voice.bin",
-     "bytes": 18908,
-     "sha256": "eb1822b74544928d9e24aa0f34b1788f1d8d5df64386ca3819ed54e10e3afe47",
-     "md5": "9482893e7df6906d0813233c4ed35ede"
+     "asset": "coverage-TX-voice.bin",
+     "bytes": 23421,
+     "sha256": "7dd5e519b067f421c232ed7daf36c005c6250abeff56f636dd5b27adc4ad62d6",
+     "md5": "27945590d8aa84ae2c69f449b09c8098",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-TX-z14.pmtiles",
@@ -3272,7 +3317,7 @@
    ]
   },
   "UT": {
-   "bytes": 211222088,
+   "bytes": 211225313,
    "builtAt": "2026-09-26T15:58:11.266Z",
    "components": {
     "basemap": {
@@ -3303,10 +3348,11 @@
     },
     {
      "path": "coverage-UT-voice.bin",
-     "asset": "UT--coverage-UT-voice.bin",
-     "bytes": 12432,
-     "sha256": "6266818371343d0a3998c316f6245ce524e586b03cc7d54f1cf44b36ecb69ea2",
-     "md5": "a15089d82df9506dcb69c344c2594bfe"
+     "asset": "coverage-UT-voice.bin",
+     "bytes": 15657,
+     "sha256": "90ab6ff7f9abbb54655525cf4cdb0816aeb5132c96310ad47b94ee2f59f13be8",
+     "md5": "d61e846296bf85c4c1b5a2a6c3bab6b6",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-UT-z14.pmtiles",
@@ -3346,7 +3392,7 @@
    ]
   },
   "VA": {
-   "bytes": 550530805,
+   "bytes": 550532708,
    "builtAt": "2026-09-26T15:58:31.076Z",
    "components": {
     "basemap": {
@@ -3377,10 +3423,11 @@
     },
     {
      "path": "coverage-VA-voice.bin",
-     "asset": "VA--coverage-VA-voice.bin",
-     "bytes": 6190,
-     "sha256": "759e0a6968155ccda51e380da0db12579e3b9b95744105bd2e45f364e3529d9e",
-     "md5": "444999719ef9bcdbd84b83d6d46133f8"
+     "asset": "coverage-VA-voice.bin",
+     "bytes": 8093,
+     "sha256": "5e7b164e21bcfb9f2e08caf1910c2398259a153d9708d3caa6593d72534e3b61",
+     "md5": "05343dab700f57d3cedd407394d009c1",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-VA-z14.pmtiles",
@@ -3420,7 +3467,7 @@
    ]
   },
   "VT": {
-   "bytes": 106037711,
+   "bytes": 106038745,
    "builtAt": "2026-09-26T15:58:36.902Z",
    "components": {
     "basemap": {
@@ -3451,10 +3498,11 @@
     },
     {
      "path": "coverage-VT-voice.bin",
-     "asset": "VT--coverage-VT-voice.bin",
-     "bytes": 2344,
-     "sha256": "812d045d7b3649f32acae2782f99dd83774fa5649451830fe18924e64c4b66bd",
-     "md5": "6e56de9fb7ff18a32f3f342e4cd16faa"
+     "asset": "coverage-VT-voice.bin",
+     "bytes": 3378,
+     "sha256": "389f88747c6769165c24d40da8798f9317d15732dd7357b805bf9bddfec99d99",
+     "md5": "d608e487428a7b066e03120ca8528b60",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-VT-z14.pmtiles",
@@ -3494,7 +3542,7 @@
    ]
   },
   "WA": {
-   "bytes": 392179506,
+   "bytes": 392182047,
    "builtAt": "2026-09-26T15:59:03.278Z",
    "components": {
     "basemap": {
@@ -3525,10 +3573,11 @@
     },
     {
      "path": "coverage-WA-voice.bin",
-     "asset": "WA--coverage-WA-voice.bin",
-     "bytes": 12898,
-     "sha256": "3c24263b8c03a1131f836198943bd181c4f79c2d2535b7058d82131d67d30932",
-     "md5": "fd92ebda83ad50baf5c215f0afffd319"
+     "asset": "coverage-WA-voice.bin",
+     "bytes": 15439,
+     "sha256": "b8e8d12ffe2390951cf76d4443798e9e81cb79bf911a126c95f2dd43b077dfed",
+     "md5": "438b055b414b48341dc63eb5bc6b467e",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-WA-z14.pmtiles",
@@ -3568,7 +3617,7 @@
    ]
   },
   "WI": {
-   "bytes": 329862535,
+   "bytes": 329863920,
    "builtAt": "2026-09-26T15:59:30.955Z",
    "components": {
     "basemap": {
@@ -3599,10 +3648,11 @@
     },
     {
      "path": "coverage-WI-voice.bin",
-     "asset": "WI--coverage-WI-voice.bin",
-     "bytes": 7999,
-     "sha256": "248f6b4d1d301cf7b391ff7b9f4835d27f85c10c8c6fca8571e28515f2abf764",
-     "md5": "ed8531cbbba15f8f506618155d522628"
+     "asset": "coverage-WI-voice.bin",
+     "bytes": 9384,
+     "sha256": "be1b06c044c742acd7a84a4b519d6cece97c3802be4212cbd8c9962e70f4610f",
+     "md5": "ee9bc5a52e73767dbe139e4df08d3f8c",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-WI-z14.pmtiles",
@@ -3642,7 +3692,7 @@
    ]
   },
   "WV": {
-   "bytes": 381146478,
+   "bytes": 381147485,
    "builtAt": "2026-09-26T15:59:38.228Z",
    "components": {
     "basemap": {
@@ -3673,10 +3723,11 @@
     },
     {
      "path": "coverage-WV-voice.bin",
-     "asset": "WV--coverage-WV-voice.bin",
-     "bytes": 5299,
-     "sha256": "97cbf6ee6cc47c8f2126be44211da1778ea1b74a0b06532fe27bc6064b22281c",
-     "md5": "ce6652335d316bbf5d062aab4579a1a9"
+     "asset": "coverage-WV-voice.bin",
+     "bytes": 6306,
+     "sha256": "05161ec848b2b1e859a7543bc681fc389ad0b4fb5d8dddc94a347ef3f5097af4",
+     "md5": "81afce800be292328000d32d80e69f59",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-WV-z14.pmtiles",
@@ -3716,7 +3767,7 @@
    ]
   },
   "WY": {
-   "bytes": 187455951,
+   "bytes": 187460535,
    "builtAt": "2026-09-26T16:00:16.624Z",
    "components": {
     "basemap": {
@@ -3747,10 +3798,11 @@
     },
     {
      "path": "coverage-WY-voice.bin",
-     "asset": "WY--coverage-WY-voice.bin",
-     "bytes": 18840,
-     "sha256": "f070e5bfd34c3a828e2efc9c5f8043b9a4cf3de3b028941730a78d437c06cab2",
-     "md5": "e2d63a12723f96bfffc931027d399ece"
+     "asset": "coverage-WY-voice.bin",
+     "bytes": 23424,
+     "sha256": "489fb06c3f697bc48bca9401da13f4d1745b9a4779b84572278a9f604e551577",
+     "md5": "02e7a62f53e2f5ff6f5b764ba795261c",
+     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
     },
     {
      "path": "map-WY-z14.pmtiles",
@@ -4385,10 +4437,11 @@
     "files": [
      {
       "path": "coverage-CA-voice.bin",
-      "asset": "CA-base--coverage-CA-voice.bin",
-      "bytes": 21765,
-      "sha256": "06dcc0804c3ad04487c550e686aef71db6f489f1172a6b4f4819e13a2d0450f4",
-      "md5": "c8b453036b559927c5bddbb3ae1b38b1"
+      "asset": "coverage-CA-voice.bin",
+      "bytes": 27349,
+      "sha256": "994f1d646c4baaccd7281f32481fd002d2f23da3fa11d5a46fc9fe74f53ccc34",
+      "md5": "e0fffdcdf615f1cc157354c8031d1a24",
+      "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/coverage-2026-12/"
      },
      {
       "path": "map-CA-overview.pmtiles",
@@ -4433,7 +4486,7 @@
       "md5": "6f5ae92bc2be3479c61f7ce8273a32d4"
      }
     ],
-    "bytes": 32315379,
+    "bytes": 32320963,
     "baseUrl": "https://github.com/r-magnus/fred-maps/releases/download/regions-2026-11/"
    },
    "regions": {
